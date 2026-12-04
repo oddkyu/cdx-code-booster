@@ -4,28 +4,9 @@
   "title": "CDX Code Booster",
   "description": "Local AST smart file slicer, CI error log slimmer, and 5-IDE shared memory MCP server.",
   "version": "1.5.0",
-  "websiteUrl": "https://cdxengine.com/booster_en.html",
+  "websiteUrl": "https://cdxengine.com/booster_en",
   "repository": {
     "url": "https://github.com/oddkyu/cdx-code-booster",
     "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "pypi",
-      "registryBaseUrl": "https://pypi.org",
-      "identifier": "cdx-code-booster",
-      "version": "1.5.0",
-      "runtimeHint": "uvx",
-      "transport": {
-        "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "named",
-          "name": "--mcp",
-          "description": "Start the 3-tool stdio MCP server"
-        }
-      ]
-    }
-  ]
+  }
 }
