@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.oddkyu/cdx-code-booster",
+  "name": "com.cdxengine/cdx-code-booster",
   "title": "CDX Code Booster",
-  "description": "Local AST smart file reader, CI error log slimmer, and 5-IDE auto-compacting shared memory MCP server.",
+  "description": "Local AST smart file slicer, CI error log slimmer, and 5-IDE shared memory MCP server.",
   "version": "1.5.0",
   "websiteUrl": "https://cdxengine.com/booster_en.html",
   "repository": {
