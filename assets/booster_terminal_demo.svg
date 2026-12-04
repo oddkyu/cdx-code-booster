@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 370" width="980" height="370" role="img" aria-label="CDX Code Booster Before vs After Payload Comparison">
+  <rect width="980" height="370" rx="12" fill="#0F172A"/>
+  <rect x="1" y="1" width="978" height="368" rx="11" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Top Window Bar -->
+  <rect x="2" y="2" width="976" height="40" rx="10" fill="#1E293B"/>
+  <circle cx="24" cy="22" r="5.5" fill="#EF4444"/>
+  <circle cx="42" cy="22" r="5.5" fill="#F59E0B"/>
+  <circle cx="60" cy="22" r="5.5" fill="#10B981"/>
+  <text x="84" y="27" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">cdx-code-booster v1.5.0 — Measured MCP Payload Comparison (1,262-Line Orchestrator)</text>
+
+  <!-- Left Pane: Raw Unfiltered Read -->
+  <rect x="20" y="58" width="458" height="292" rx="8" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="38" y="84" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">WITHOUT BOOSTER · STANDARD FULL-FILE READ + GREP</text>
+  <text x="38" y="110" fill="#F87171" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">14,053 tokens  (+ 3 speculative turns)</text>
+  <line x1="38" y1="124" x2="460" y2="124" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="38" y="148" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Turn 1] Read entire 1,262-line file into context</text>
+  <text x="38" y="172" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Turn 2] Run repo grep to locate imported helpers</text>
+  <text x="38" y="196" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Turn 3] Read 750-line imported module in full</text>
+  <text x="38" y="220" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Log]    Dump 500 lines of node_modules frames</text>
+  <text x="38" y="244" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Switch] Re-explain architecture in next IDE</text>
+
+  <rect x="38" y="274" width="422" height="56" rx="6" fill="#1E293B"/>
+  <text x="52" y="297" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Result: Rapid 5-hour session cap exhaustion</text>
+  <text x="52" y="317" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">&amp; repeated dead-ends after switching coding agents</text>
+
+  <!-- Right Pane: Boosted Surgical Slice -->
+  <rect x="502" y="58" width="458" height="292" rx="8" fill="#0B1220" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="520" y="84" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">WITH CDX CODE BOOSTER · AST + COT ANCHOR</text>
+  <text x="520" y="110" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">520 tokens  (-96.3% saved · 1-turn exact pin)</text>
+  <line x1="520" y1="124" x2="942" y2="124" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="520" y="148" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[CDX CoT Anchor — Intra &amp; Cross-File Call Graph]</text>
+  <text x="520" y="172" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">  Calls   -&gt; billing/api.ts:approveItem (L8-L13)</text>
+  <text x="520" y="196" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">  Callers &lt;- pages/AuditView.tsx:L42</text>
+  <text x="520" y="220" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Slice]   target symbol extracted (exact bounds)</text>
+  <text x="520" y="244" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">[Memory]  Top-9 SQLite brief across 5 IDEs</text>
+
+  <rect x="520" y="274" width="422" height="56" rx="6" fill="#064E3B"/>
+  <text x="534" y="297" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Result: ~40%-50% overall session quota saved</text>
+  <text x="534" y="317" fill="#D1FAE5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">100% local execution · 0 bytes sent externally</text>
+</svg>

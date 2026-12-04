@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.oddkyu/cdx-code-booster",
+  "title": "CDX Code Booster",
+  "description": "Local AST smart file reader, CI error log slimmer, and 5-IDE auto-compacting shared memory MCP server.",
+  "version": "1.5.0",
+  "websiteUrl": "https://cdxengine.com/booster_en.html",
+  "repository": {
+    "url": "https://github.com/oddkyu/cdx-code-booster",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "cdx-code-booster",
+      "version": "1.5.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--mcp",
+          "description": "Start the 3-tool stdio MCP server"
+        }
+      ]
+    }
+  ]
+}
