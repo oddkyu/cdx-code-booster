@@ -10,6 +10,7 @@
 [![Platforms](https://img.shields.io/badge/OS-macOS%20%7C%20Linux%20%7C%20Windows-0F172A.svg)](https://cdxengine.com/booster_en.html)
 [![IDEs](https://img.shields.io/badge/MCP-Claude%20Code%20%7C%20Cursor%20%7C%20VS%20Code%20%7C%20Codex%20%7C%20Antigravity-2563EB.svg)](https://cdxengine.com/booster_en.html)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%C2%B7%20Zero%20Telemetry-059669.svg)](SECURITY.md)
+[![oddkyu/cdx-code-booster MCP server](https://glama.ai/mcp/servers/oddkyu/cdx-code-booster/badges/score.svg)](https://glama.ai/mcp/servers/oddkyu/cdx-code-booster)
 
 ![CDX Code Booster Payload Comparison](assets/booster_terminal_demo.svg)
 
@@ -85,4 +86,15 @@ CDX Code Booster — Local Reproducible Benchmark Results
 
 Full Documentation: [cdxengine.com/booster_docs_en.html](https://cdxengine.com/booster_docs_en.html) · Product Page: [cdxengine.com/booster_en.html](https://cdxengine.com/booster_en.html) · Support: `support@cdxengine.com`
 
+---
+
+## Glama MCP Server Listing & Online Inspector
+
+Browse the `cdx-code-booster` tool schemas, check its quality score on [Glama MCP Directory](https://glama.ai/mcp/servers/oddkyu/cdx-code-booster), or inspect its 3-tool protocol online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/oddkyu/cdx-code-booster">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/oddkyu/cdx-code-booster/badge" alt="CDX Code Booster MCP server" />
+</a>
+
+<!-- mcp-name: com.cdxengine/cdx-code-booster -->
 <!-- mcp-name: io.github.oddkyu/cdx-code-booster -->
