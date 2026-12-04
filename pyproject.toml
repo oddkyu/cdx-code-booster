@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdx-code-booster-mcp-adapter"
+version = "1.5.0"
+description = "Open MCP stdio server adapter for CDX Code Booster (AST smart file slicer, log slimmer, and cross-agent SQLite memory)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Cantor Labs", email = "support@cdxengine.com" }]
+dependencies = [
+    "cdx-code-booster>=1.5.0",
+]
+
+[project.scripts]
+cdx-code-booster-mcp-adapter = "cdx_code_booster_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
