@@ -1,6 +1,6 @@
 # CDX Code Booster (`cdx-code-booster` v1.5.0)
 
-[English](README.md) | [한국어](README.ko.md) | **日本語**
+[English](README.md) | [한국어](README.ko.md) | **日本語** | [简体中文](README.zh-CN.md)
 
 > **1,000行超のファイル丸ごと読み込み・大量のCIエラーログ・IDE切り替え時の再説明によるトークン浪費を削減。**  
 > **100%ローカル実行のASTスマートリーダー・ファイル間CoTアンカー・CIログスリマー・5大IDE対応共有メモリMCPサーバー**

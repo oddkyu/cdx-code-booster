@@ -1,6 +1,6 @@
 # CDX Code Booster (`cdx-code-booster` v1.5.0)
 
-**English** | [한국어](README.ko.md) | [日本語](README.ja.md)
+**English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
 > **Stop Burning AI Coding Quota on 1,000-Line File Reads, Noisy CI Logs, and IDE Switches.**  
 > **100% Local AST Smart Reader, Cross-File CoT Anchor, Polyglot Log Slimmer & Auto-Compacting 5-IDE Shared Memory MCP Server.**

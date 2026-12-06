@@ -1,6 +1,6 @@
 # CDX Code Booster (`cdx-code-booster` v1.5.0)
 
-[English](README.md) | **한국어** | [日本語](README.ja.md)
+[English](README.md) | **한국어** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
 > **1,000줄 파일 통째 열람·500줄 에러 로그·IDE 전환 재설명으로 낭비되는 AI 코딩 쿼터를 줄이세요.**  
 > **100% 로컬 AST 스마트 리더 · 파일 간 CoT 앵커 · 다국어 에러 로그 슬리머 · 5대 IDE 자동 정돈 공유 기억 MCP 서버**
