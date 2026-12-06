@@ -11,6 +11,7 @@
 [![IDEs](https://img.shields.io/badge/MCP-Claude%20Code%20%7C%20Cursor%20%7C%20VS%20Code%20%7C%20Codex%20%7C%20Antigravity-2563EB.svg)](https://cdxengine.com/booster_en.html)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%C2%B7%20Zero%20Telemetry-059669.svg)](SECURITY.md)
 [![oddkyu/cdx-code-booster MCP server](https://glama.ai/mcp/servers/oddkyu/cdx-code-booster/badges/score.svg)](https://glama.ai/mcp/servers/oddkyu/cdx-code-booster)
+[![CDX Code Booster MCP on mcprush](https://mcprush.com/badge/cdx-code-booster-mcp/score.svg)](https://mcprush.com/to/cdx-code-booster-mcp?ref=badge)
 
 ![CDX Code Booster Payload Comparison](assets/booster_terminal_demo.svg)
 
