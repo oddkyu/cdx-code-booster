@@ -1,5 +1,14 @@
 FROM python:3.12-slim
-ENV PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
-WORKDIR /workspace
-RUN pip install cdx-code-booster==1.5.0
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    CDX_FORCE_COMMUNITY=1
+
+COPY pyproject.toml LICENSE README.md ./
+COPY src ./src
+
+RUN pip install --no-cache-dir .
+
 ENTRYPOINT ["cdx-code-booster-mcp"]

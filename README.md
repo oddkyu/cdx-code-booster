@@ -16,7 +16,22 @@
 
 ---
 
-## 10-Second Install (Zero API Keys · Zero Signup · 30-Day Full Trial)
+## Open-Core Architecture (MIT MCP Server + Optional Native Pro Engine)
+
+This repository includes a **100% standalone, zero-dependency MIT-licensed MCP JSON-RPC 2.0 server** ([`src/cdx_code_booster_mcp/`](src/cdx_code_booster_mcp/)) plus a ready-to-run [`Dockerfile`](Dockerfile):
+
+- **Community Open-Core (MIT, built into this repo):** Runs 100% standalone and **stateless / read-only** (zero disk writes) with only the Python 3.10+ standard library (`pip install .` or `docker build -t cdx-code-booster-mcp .`), implementing `cdx_smart_file_read` (Python AST & regex symbol slicing) and `cdx_slim_log` (repetitive log deduplication + causal frame pinning).
+- **Native Pro Accelerator (`pip install cdx-code-booster`):** Pre-compiled native wheels that automatically plug into the MCP interface to unlock **persistent cross-IDE `cdx_agent_memory` (auto-compacting vault & `obsolete` dead-end quarantine)**, cross-file `[CDX CoT Anchor]` call graphs, and higher compression ratios (`65%–96%`).
+
+### Run Standalone Open-Core MCP Server (from this repo)
+```bash
+pip install .
+cdx-code-booster-mcp
+```
+
+---
+
+## 10-Second Pro Native Install (Zero API Keys · Zero Signup · 30-Day Full Trial)
 
 ### macOS (Homebrew / Apple Silicon & Intel) & Linux (PEP-668 Clean Install via `uv` or `pipx`)
 ```bash
